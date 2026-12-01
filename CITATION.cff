@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "FIUbullshark: analysis of Florida bull shark acoustic telemetry data"
+abstract: >-
+  R package holding the analysis pipeline for Florida International University bull shark
+  acoustic telemetry data, from sharks tagged by Yannis Papastamatiou and the FIU lab team
+  in 2023.
+authors:
+  - family-names: Dedman
+    given-names: Simon
+    orcid: "https://orcid.org/0000-0002-9108-972X"
+    affiliation: "Florida International University"
+  - family-names: Spurgeon
+    given-names: Emily
+    orcid: "https://orcid.org/0000-0001-9587-7179"
+    affiliation: "Florida International University"
+repository-code: "https://github.com/SimonDedman/FIUbullshark"
+license: MIT
+keywords:
+  - bull shark
+  - acoustic telemetry
+  - movement ecology
+  - R
