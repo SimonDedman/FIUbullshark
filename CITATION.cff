@@ -1,6 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 type: software
+doi: "10.5281/zenodo.24731742"
 title: "FIUbullshark: analysis of Florida bull shark acoustic telemetry data"
 abstract: >-
   R package holding the analysis pipeline for Florida International University bull shark

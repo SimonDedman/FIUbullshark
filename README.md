@@ -1,6 +1,7 @@
 # FIUbullshark
 
 <!-- badges: start -->
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24731742.svg)](https://doi.org/10.5281/zenodo.24731742)
 <!-- badges: end -->
 
 Analysis code for Florida International University (FIU) bull shark (*Carcharhinus leucas*) acoustic telemetry in Florida, from sharks tagged by Yannis Papastamatiou and the FIU lab team from 2023. It is laid out as an R package, but it is a set of analysis scripts rather than a general-purpose tool: the scripts read the project's own data from local paths (`loadloc`), so set those first.
