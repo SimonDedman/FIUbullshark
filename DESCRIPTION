@@ -1,12 +1,16 @@
 Package: FIUbullshark
 Title: A Package To Analyse Florida Bull Shark Acoustic Telemetry Data
 Version: 2023.12.07
-Authors@R: 
+Authors@R: c(
     person(given = "Simon",
            family = "Dedman",
            email = "simondedman@gmail.com",
            role = c("aut", "cre"),
-           comment = c(ORCID = "0000-0002-9108-972X"))
+           comment = c(ORCID = "0000-0002-9108-972X")),
+    person(given = "Emily",
+           family = "Spurgeon",
+           role = "aut",
+           comment = c(ORCID = "0000-0001-9587-7179")))
 Description: Analysis pipeline for FIU Florida bull shark acoustic telemetry data, tagged by Yannis Papastamatiou and FIU lab team in 2023.
 License: MIT + file LICENSE
 Encoding: UTF-8
